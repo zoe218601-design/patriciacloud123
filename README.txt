@@ -23,4 +23,4 @@ Patricia Yang — Light / Dark Edition
 - script.js / module-pages.js / portfolio.js：语言按钮只绑定语言切换，
   使用可容错的存储，防止主题按钮与语言切换冲突。
 
-邮箱：patricia@patriciayangcloud.com
+邮箱：Patricia.yang@capgemini.com
